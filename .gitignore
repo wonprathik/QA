@@ -1,0 +1,21 @@
+
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.*
+dist/
+coverage/
+*.tsbuildinfo
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
