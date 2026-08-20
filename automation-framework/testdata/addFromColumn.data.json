@@ -1,0 +1,5 @@
+[
+  { "column": "todo", "title": "New To Do task via plus icon" },
+  { "column": "in-progress", "title": "New In Progress task via plus icon" },
+  { "column": "completed", "title": "New Completed task via plus icon" }
+]

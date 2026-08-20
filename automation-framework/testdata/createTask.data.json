@@ -1,0 +1,22 @@
+[
+  {
+    "testCase": "High priority task with description, tags, and due date",
+    "title": "Design landing page",
+    "description": "Create hero section and pricing cards",
+    "priority": "high",
+    "tags": "design, marketing",
+    "dueDate": "2026-09-01"
+  },
+  {
+    "testCase": "Medium priority task with tags, no due date",
+    "title": "Fix login bug",
+    "description": "Session expires too early",
+    "priority": "medium",
+    "tags": "bug, backend"
+  },
+  {
+    "testCase": "Low priority task with only a title",
+    "title": "Team standup notes",
+    "priority": "low"
+  }
+]
